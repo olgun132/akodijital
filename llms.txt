@@ -10,10 +10,10 @@ E-posta: info@akodijital.com
 Hizmet bölgesi: İskenderun, Antakya, Payas, Dörtyol, Arsuz, Erzin, Belen ve tüm Hatay; Türkiye genelinde uzaktan.
 
 ## Web tasarım fiyatları (başlangıç fiyatı, TL)
-- Mini (tek sayfa landing): 12.500 ₺ tek seferlik, teslim 3-5 iş günü
-- Standart (3-5 sayfa): 20.000 ₺'den, teslim 1-2 hafta
-- Profesyonel (5-15 sayfa, yönetim paneli): 35.000 ₺'den, teslim 2-3 hafta
-- Premium (17+ sayfa, her şey dahil): 65.000 ₺'den, teslim 3-4 hafta
+- Tek Sayfa Vitrin: 6.500 ₺ (ilk 5 müşteriye, sonra 7.500 ₺), teslim 1-3 iş günü
+- Kurumsal 7 Sayfa: 14.900 ₺'den, teslim 1-5 gün
+- Profesyonel (7-15 sayfa, yönetim paneli): 35.000 ₺'den, teslim 3-5 gün
+- Elit (siteye özel, her şey dahil full paket): fiyat teklife göre, teslim 1-2 hafta
 
 ## Aylık hizmetler (başlangıç fiyatı)
 - SEO yönetimi: 3.000 ₺/ay'dan
@@ -28,6 +28,8 @@ Hizmet bölgesi: İskenderun, Antakya, Payas, Dörtyol, Arsuz, Erzin, Belen ve t
 - [Portfolyo](https://www.akodijital.com/portfolyo.html)
 - [Hakkımızda](https://www.akodijital.com/hakkimizda.html)
 - [İskenderun Web Tasarım](https://www.akodijital.com/iskenderun-web-tasarim.html)
+- [Hatay Web Tasarım](https://www.akodijital.com/hatay-web-tasarim.html)
+- [Hatay Dijital Ajans](https://www.akodijital.com/hatay-dijital-ajans.html)
 - [İskenderun SEO](https://www.akodijital.com/iskenderun-seo.html)
 - [İskenderun Reklam Ajansı](https://www.akodijital.com/iskenderun-reklam-ajansi.html)
 - [Blog](https://www.akodijital.com/blog.html)
@@ -36,3 +38,11 @@ Hizmet bölgesi: İskenderun, Antakya, Payas, Dörtyol, Arsuz, Erzin, Belen ve t
 ## Notlar
 - Teslim edilen işlerde 14 gün ücretsiz düzeltme verilir. Arama motorlarında belirli bir sıralama garanti edilmez.
 - Yayındaki proje örnekleri: hatayihh.org.tr, stkdanismanlik.com, ahinurgelinlik.com
+
+## Fiyatlar (KDV hariç)
+- Haritada Görün (Google İşletme Profili): 3.000 TL, teslim 2-3 gün
+- Tek Sayfa Vitrin: 6.500 TL (ilk 5 müşteriye, sonra 7.500 TL), teslim 1-3 iş günü
+- Kurumsal 7 Sayfa: 14.900 TL (7 sayfaya kadar), teslim 1-5 gün
+- Profesyonel: 35.000 TL'den, teslim 3-5 gün
+- Elit: teklife göre, teslim 1-2 hafta
+Tam liste: https://www.akodijital.com/fiyatlandirma.html

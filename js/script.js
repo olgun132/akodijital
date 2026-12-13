@@ -135,6 +135,40 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // ═══════════════════════════════════════════════════════════════════
+    // 5. SAYAÇ ANİMASYONU (İSTATİSTİK ŞERİDİ) - SADECE GÖRÜNÜNCE, TEK SEFER
+    // ═══════════════════════════════════════════════════════════════════
+    const countElements = document.querySelectorAll('.h-count');
+
+    if (countElements.length && 'IntersectionObserver' in window) {
+        const countObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                const el = entry.target;
+                const target = parseInt(el.getAttribute('data-target'), 10) || 0;
+                const useLocale = el.hasAttribute('data-locale');
+                const duration = 900;
+                const startTime = performance.now();
+
+                function tick(now) {
+                    const progress = Math.min((now - startTime) / duration, 1);
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    const value = Math.round(target * eased);
+                    el.textContent = useLocale ? value.toLocaleString('tr-TR') : String(value);
+                    if (progress < 1) {
+                        requestAnimationFrame(tick);
+                    } else {
+                        el.textContent = useLocale ? target.toLocaleString('tr-TR') : String(target);
+                    }
+                }
+                requestAnimationFrame(tick);
+                countObserver.unobserve(el);
+            });
+        }, {threshold: 0.4});
+
+        countElements.forEach(el => countObserver.observe(el));
+    }
+
+    // ═══════════════════════════════════════════════════════════════════
     // 6. VIEWPORT VISIBILITY API - SAYFA ARKA PLANDA MIYSA DURDURULUYOR
     // ═══════════════════════════════════════════════════════════════════
     document.addEventListener('visibilitychange', () => {
