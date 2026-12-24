@@ -1,0 +1,4 @@
+# Netlify icin: /api/... adreslerini Netlify fonksiyonlarina yonlendirir.
+# Cloudflare Pages bu satirlari kullanmaz; orada functions/api/ klasoru calisir.
+/api/paytr-token    /.netlify/functions/paytr-token    200
+/api/paytr-bildirim /.netlify/functions/paytr-bildirim 200
