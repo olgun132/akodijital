@@ -37,7 +37,7 @@ Hizmet bölgesi: İskenderun, Antakya, Payas, Dörtyol, Arsuz, Erzin, Belen ve t
 
 ## Notlar
 - Teslim edilen işlerde 14 gün ücretsiz düzeltme verilir. Arama motorlarında belirli bir sıralama garanti edilmez.
-- Yayındaki proje örnekleri: hatayihh.org.tr, stkdanismanlik.com, ahinurgelinlik.com
+- Yayındaki proje örnekleri: iskenderunihh.org.tr, stkdanismanlik.com, ahinurgelinlik.com
 
 ## Fiyatlar (KDV hariç)
 - Haritada Görün (Google İşletme Profili): 3.000 TL, teslim 2-3 gün
